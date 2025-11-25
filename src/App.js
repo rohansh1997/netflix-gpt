@@ -1,11 +1,7 @@
-import './App.css';
+import Body from './components/Body';
 
 function App() {
-  return (
-    <div className="App">
-      <span className='text-3xl'>Hello world</span>
-    </div>
-  );
+  return <Body />
 }
 
 export default App;
