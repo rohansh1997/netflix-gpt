@@ -7,14 +7,13 @@ import {
   updateProfile,
 } from "firebase/auth";
 import { auth } from "../utils/firebase";
-import { useNavigate } from "react-router-dom";
+import { DEFAULT_AVATAR } from "../utils/constants";
 import { useDispatch } from "react-redux";
 import { addUser } from "../utils/userSlice";
 
 const Login = () => {
   const [isSignInForm, setIsSignInForm] = useState(true);
   const [errMessage, setErrMessage] = useState(null);
-  const navigate = useNavigate();
   const dispatch = useDispatch();
 
   const fullName = useRef(null);
@@ -43,15 +42,15 @@ const Login = () => {
           // Signed up
           const user = userCredential.user;
           console.log(user);
+
           updateProfile(auth.currentUser, {
             displayName: fullName.current.value,
-            photoURL: "https://avatars.githubusercontent.com/u/32256822?v=4",
+            photoURL: DEFAULT_AVATAR,
           })
             .then(() => {
               // Profile updated!
               const { uid, displayName, email, photoURL } = auth.currentUser;
               dispatch(addUser({ uid, displayName, email, photoURL }));
-              navigate("/browse");
             })
             .catch((error) => {
               setErrMessage(error.message);
@@ -72,7 +71,6 @@ const Login = () => {
         .then((userCredential) => {
           const user = userCredential.user;
           console.log(user);
-          navigate("/browse");
         })
         .catch((error) => {
           const errorCode = error.code;

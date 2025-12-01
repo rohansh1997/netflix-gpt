@@ -15,6 +15,19 @@
 - Created Redux Store with userSlice
 - Implemented Sign out
 - Update profile firebase call
+- Bugfix: Sign up user displayName and profile picture update
+- Bugfix: If the user is not logged in Redirect /browse to Login page and vice versa
+- Unsubscribed to the onAuthStateChanged callback
+- All hardcoded values to the constants file
+- Register TMDB API & create an app & get access token
+- Get data from TMDB now playing movies list API
+- Custom hook for Now playing movies
+- Create movieSlice
+- Update store with movies data
+- Planning for Main Container and Secondary container
+- Fetch data from trailer video
+- Update store with trailer video data
+- Embedded the Youtube video and make it autoplay and mute
 
 # Features
 
