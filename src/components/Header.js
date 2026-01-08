@@ -35,7 +35,7 @@ const Header = () => {
   };
 
   return (
-    <div className="absolute w-screen py-2 px-8 bg-gradient-to-b from-black z-50 flex justify-between">
+    <div className="absolute w-full py-2 px-8 bg-gradient-to-b from-black z-50 flex justify-between">
       <img className="w-44" src={APP_LOGO} alt="logo" />
 
       {user && (
