@@ -28,6 +28,11 @@
 - Fetch data from trailer video
 - Update store with trailer video data
 - Embedded the Youtube video and make it autoplay and mute
+- Built secondary component
+- Built Movie list
+- Built Movie card
+- TMDB Image CDN URL
+- usePopularMovies and rest custom hooks
 
 # Features
 

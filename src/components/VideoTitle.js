@@ -1,6 +1,6 @@
 const VideoTitle = ({ title, overview }) => {
   return (
-    <div className="absolute w-screen aspect-video pt-[20%] px-24 flex flex-col gap-10 text-white bg-gradient-to-r from-black">
+    <div className="absolute w-screen aspect-video pt-[15%] px-24 flex flex-col gap-10 text-white bg-gradient-to-r from-black">
       <h1 className="font-bold text-6xl">{title}</h1>
       <p className="text-lg w-1/4">{overview}</p>
       <div className="flex gap-3">
