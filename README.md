@@ -33,6 +33,9 @@
 - Built Movie card
 - TMDB Image CDN URL
 - usePopularMovies and rest custom hooks
+- GPT Search Page
+- GPT Search Bar
+- Multi-language feature in our App
 
 # Features
 
